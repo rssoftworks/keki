@@ -1,0 +1,4 @@
+Contact: mailto:rssoftworks@outlook.com
+Expires: 2027-12-13T00:00:00.000Z
+Preferred-Languages: de, en
+Canonical: https://rssoftworks.github.io/keki/.well-known/security.txt
