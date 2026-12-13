@@ -551,16 +551,16 @@ window.TEXTE = {
   "يتحدث تسع لغات",
   "Говорит на девяти языках"
  ],
- "Bald für Windows und Apple Mac.": [
-  "Bald für Windows und Apple Mac.",
-  "Coming soon for Windows and Apple Mac.",
-  "Pronto para Windows y Apple Mac.",
-  "Bientôt pour Windows et Apple Mac.",
-  "Presto per Windows e Apple Mac.",
-  "WindowsとApple Mac向けに近日公開。",
-  "即将登陆 Windows 和 Apple Mac。",
-  "قريبًا لنظامي Windows وApple Mac.",
-  "Скоро для Windows и Apple Mac."
+ "Bald für": [
+  "Bald für",
+  "Coming soon for",
+  "Pronto para",
+  "Bientôt pour",
+  "Presto per",
+  "近日公開",
+  "即将登陆",
+  "قريبًا على",
+  "Скоро для"
  ],
  "Fragen, Fehler oder ein Wunsch? Schreib uns: {mail}. Nenn uns bitte die Version (steht im Info-Fenster) und dein Gerät.": [
   "Fragen, Fehler oder ein Wunsch? Schreib uns: {mail}. Nenn uns bitte die Version (steht im Info-Fenster) und dein Gerät.",
