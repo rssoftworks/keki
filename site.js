@@ -210,7 +210,7 @@
       nachSprache.push(zeigen);
     }
 
-    /* ---------- 4) Farbe: färbt auch die Projekt-Zettel oben ---------- */
+    /* ---------- 4) Farbe: färbt nur die eigene Kachel ---------- */
     function farben() {
       const liste = ['#ff3d5a', '#ff6a2b', '#ffc828', '#c8f04a', '#1fbf6a', '#12c2b5', '#4cc3ff', '#2f6bff', '#7b5cff', '#b44dff', '#ff7ac6', '#e8d6b0'];
       const hell = ['#ffc828', '#c8f04a', '#1fbf6a', '#12c2b5', '#4cc3ff', '#ff7ac6', '#e8d6b0', '#ff6a2b'];
@@ -222,8 +222,8 @@
         b.setAttribute('aria-label', namen[i]);
         b.setAttribute('aria-pressed', String(f === '#c8f04a'));
         b.addEventListener('click', function () {
-          root.style.setProperty('--proj', f);
-          root.style.setProperty('--projink', hell.indexOf(f) >= 0 ? '#1c1c1c' : '#ffffff');
+          q('.eigen').style.setProperty('--eigen', f);
+          q('.eigen').style.setProperty('--eigenink', hell.indexOf(f) >= 0 ? '#1c1c1c' : '#ffffff');
           all('#farben button').forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
         });
         q('#farben').append(b);

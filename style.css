@@ -110,7 +110,8 @@ input[type=range]::-moz-range-thumb{width:44px;height:44px;border-radius:50%;bac
 @media (max-width:420px){#wohin .pill{font-size:14px;line-height:1.25;text-align:center}}
 
 /* 4) Deine Farbe */
-.eigen{background:var(--proj);color:var(--projink);border-radius:40px;padding:clamp(24px,5vw,56px);transition:background .25s,color .25s}
+/* Die Farbwahl hier färbt nur diese Kachel. Die Projekt-Zettel oben bleiben Limette, damit sie nie wie Morgen, Privat oder Business aussehen. */
+.eigen{--eigen:var(--proj);--eigenink:var(--projink);background:var(--eigen);color:var(--eigenink);border-radius:40px;padding:clamp(24px,5vw,56px);transition:background .25s,color .25s}
 .eigen input{width:100%;background:none;border:0;border-bottom:3px solid currentColor;font-stretch:62%;font-weight:700;text-transform:uppercase;font-size:clamp(48px,9vw,118px);line-height:1.1}
 .eigen input::placeholder{color:currentColor;opacity:.55}
 .farben{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
